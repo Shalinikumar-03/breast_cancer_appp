@@ -1,0 +1,46 @@
+{
+  "Coimbatore": [
+    {"name": "KG Hospital", "address": "Avinashi Road, Coimbatore", "rating": 4.5},
+    {"name": "GKNM Hospital", "address": "NSR Road, Coimbatore", "rating": 4.3},
+    {"name": "Ramakrishna Hospital", "address": "Peelamedu, Coimbatore", "rating": 4.0}
+  ],
+  "Chennai": [
+    {"name": "Apollo Hospital", "address": "Greams Road, Chennai", "rating": 4.6},
+    {"name": "MIOT Hospital", "address": "Manapakkam, Chennai", "rating": 4.4}
+  ],
+  "Bangalore": [
+    {"name": "Fortis Hospital", "address": "Bannerghatta Road, Bangalore", "rating": 4.5},
+    {"name": "Manipal Hospital", "address": "Old Airport Road, Bangalore", "rating": 4.3}
+  ],
+  "Mumbai": [
+    {"name": "Lilavati Hospital", "address": "Bandra West, Mumbai", "rating": 4.5},
+    {"name": "Nanavati Hospital", "address": "Vile Parle West, Mumbai", "rating": 4.4}
+  ],
+  "Delhi": [
+    {"name": "AIIMS Hospital", "address": "Ansari Nagar, Delhi", "rating": 4.7},
+    {"name": "Fortis Hospital", "address": "Shalimar Bagh, Delhi", "rating": 4.5}
+  ],
+  "Hyderabad": [
+    {"name": "Continental Hospital", "address": "Gachibowli, Hyderabad", "rating": 4.6},
+    {"name": "KIMS Hospital", "address": "Secunderabad, Hyderabad", "rating": 4.4}
+  ],
+  "Pune": [
+    {"name": "Ruby Hall Clinic", "address": "Bund Garden, Pune", "rating": 4.5},
+    {"name": "Sahyadri Hospital", "address": "Deccan Gymkhana, Pune", "rating": 4.3}
+  ],
+  "Kolkata": [
+    {"name": "Apollo Gleneagles", "address": "Salt Lake, Kolkata", "rating": 4.5},
+    {"name": "Belle Vue Clinic", "address": "Alipore, Kolkata", "rating": 4.3}
+  ],
+  "Ahmedabad": [
+    {"name": "CIMS Hospital", "address": "Navrangpura, Ahmedabad", "rating": 4.6},
+    {"name": "Shalby Hospital", "address": "Vastrapur, Ahmedabad", "rating": 4.4}
+  ],
+  "Jaipur": [
+    {"name": "Fortis Escorts", "address": "Jawahar Circle, Jaipur", "rating": 4.5},
+    {"name": "Apex Hospital", "address": "Malviya Nagar, Jaipur", "rating": 4.3}
+  ],
+  "default": [
+    {"name": "Nearest Multi-speciality Hospital", "address": "Unknown", "rating": 0}
+  ]
+}

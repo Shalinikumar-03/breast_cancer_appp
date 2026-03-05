@@ -1,0 +1,205 @@
+/* Global index styles (base setup for the whole app) */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar-nav .nav-link {
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #d63384;
+  text-decoration: underline;
+}
+
+.navbar-nav .fw-semibold.text-primary {
+  color: #d63384 !important;
+}
+
+
+/* Smooth link transitions */
+a {
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+a:hover {
+  color: #0d6efd;
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.mt-4 {
+  margin-top: 1.5rem;
+}
+
+.hover-card {
+  transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+ 
+body, html {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------- */
+/* GLOBAL DARK MODE */
+/* --------------------------- */
+
+.dark-mode {
+  background-color: #0d1117 !important;
+  color: #e6edf3 !important;
+}
+
+/* Cards */
+.dark-mode .card {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+}
+
+/* Inputs / Forms */
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+}
+
+/* Buttons */
+.dark-mode button {
+  background-color: #21262d !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+}
+.dark-mode button:hover {
+  background-color: #30363d !important;
+}
+
+/* Links */
+.dark-mode a {
+  color: #58a6ff !important;
+}
+
+/* Table */
+.dark-mode table {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+}
+.dark-mode th,
+.dark-mode td {
+  border: 1px solid #30363d !important;
+}
+
+/* Map container */
+.dark-mode .map-container {
+  filter: brightness(0.85);
+}
+
+/* Chatbot bubble */
+.dark-mode .chat-bubble {
+  background-color: #21262d !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+}
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Remove ALL bootstrap container padding from full-width sections */
+.full-width {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #d63384;
+  text-decoration: underline;
+}
+
+.navbar-nav .fw-semibold.text-primary {
+  color: #d63384 !important;
+}
+
+/* Global dark mode */
+.dark-mode {
+  background-color: #0d1117 !important;
+  color: #e6edf3 !important;
+}
+
+.dark-mode .card,
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea,
+.dark-mode button {
+  background-color: #161b22 !important;
+  border: 1px solid #30363d !important;
+  color: #e6edf3 !important;
+}
+
+.dark-mode button:hover {
+  background-color: #30363d !important;
+}
+
+/* Chatbot bubble */
+.dark-mode .chat-bubble {
+  background-color: #21262d !important;
+  border: 1px solid #30363d !important;
+}
+
+/* Utility */
+.text-center { text-align: center; }
+.hover-card { transition: 0.3s ease; }
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}

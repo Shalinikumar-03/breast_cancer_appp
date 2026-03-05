@@ -1,0 +1,29 @@
+.prediction-form {
+  background: #fff;
+  border: 2px solid #f3c2c2;
+  border-radius: 16px;
+  transition: all 0.3s ease-in-out;
+}
+
+.prediction-form:hover {
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.2);
+}
+
+.prediction-form h3 {
+  color: #e83e8c;
+  font-weight: 600;
+}
+
+.form-label {
+  color: #333;
+  font-size: 15px;
+}
+
+.btn-primary {
+  background-color: #e83e8c;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #d63384;
+}
